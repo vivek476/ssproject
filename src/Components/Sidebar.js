@@ -13,141 +13,141 @@ function Sidebar({ activeMenu }) {
   //  if (!["Intern Developer", "Super Admin"].includes(role)) {
   //   return null;
   // }
-  
-  return (
-<div
-  className="maxHeight"
-  style={{
-    width: "250px",
-    overflowY: "auto",
-    background: "linear-gradient(180deg, #0f2027, #203a43, #2c5364)",
-    padding: "1.5rem 1rem",
-    paddingTop: "2rem",
-    paddingBottom: "4rem",
-    color: "#fff",
-    boxShadow: "2px 0 5px rgba(0,0,0,0.3)"
-  }}
->
-  <div className="d-flex flex-column gap-2">
-    <ul className="nav nav-pills flex-column gap-2">
-        {activeMenu === "Project" && (
-          <>
-          <SidebarButton to="/digitallibraryproject" icon="bi-book" label="Digital Library" />
-          <SidebarButton to="/employeepayrollproject" icon="bi-cash-stack" label="Employee Payroll" />
-          <SidebarButton to="/attendanceportalproject" icon="bi-calendar-check" label="Attendance Portal" />
-          <SidebarButton to="/ecommerceproject" icon="bi-cart4" label="SS E-Eommerce" />
-          <SidebarButton to="/smarthouseproject" icon="bi-building" label="SS Smart House" />
-          <SidebarButton to="/smartjobsproject" icon="bi-briefcase" label="SS Smart Jobs" />
-          <SidebarButton to="/smartcaregiverproject" icon="bi-hospital" label="Smart Caregiver" />
-          </>
-        )}
 
-        {/*{role === "Intern Developer" && activeMenu === "Fullstack" && ( */}
-        {activeMenu === "Fullstack" && (
-          <>
-          <SidebarButton to="/languagestatic" icon="bi-ui-checks-grid" label="Language" />
-          <SidebarButton to="/countrystatic" icon="bi-ui-checks-grid" label="Country" />
-          <SidebarButton to="/statestatic" icon="bi-caret-down-square" label="State" />
-          <SidebarButton to="/districtstatic" icon="bi-diagram-3" label="District" />
-          <SidebarButton to="/imageuploadstatic" icon="bi-file-image" label="Image Upload" />
-          <SidebarButton to="/radiobuttonstatic" icon="bi-record-circle" label="Radio Button" />
-          <SidebarButton to="/searchingstatic" icon="bi-search" label="Searching" />
-          <SidebarButton to="/paginationstatic" icon="bi-list-nested" label="Pagination" />
-          <SidebarButton to="/exportcsvstatic" icon="bi-list-nested" label="Export CSV" />          
-          <SidebarButton to="/checkboxstatic" icon="bi-check-square" label="Checkbox" />
-          <SidebarButton to="/multiselectdropdownstatic" icon="bi-check2-square" label="Multi Select Dropdown" />
-          <SidebarButton to="/authenticationstatic" icon="bi-shield-lock" label="Authentication" />
+  return (
+    <div
+      className="maxHeight"
+      style={{
+        width: "250px",
+        overflowY: "auto",
+        background: "linear-gradient(180deg, #0f2027, #203a43, #2c5364)",
+        padding: "1.5rem 1rem",
+        paddingTop: "2rem",
+        paddingBottom: "4rem",
+        color: "#fff",
+        boxShadow: "2px 0 5px rgba(0,0,0,0.3)"
+      }}
+    >
+      <div className="d-flex flex-column gap-2">
+        <ul className="nav nav-pills flex-column gap-2">
+          {activeMenu === "Project" && (
+            <>
+              <SidebarButton to="/digitallibraryproject" icon="bi-book" label="Digital Library" />
+              <SidebarButton to="/employeepayrollproject" icon="bi-cash-stack" label="Employee Payroll" />
+              <SidebarButton to="/attendanceportalproject" icon="bi-calendar-check" label="Attendance Portal" />
+              <SidebarButton to="/ecommerceproject" icon="bi-cart4" label="SS E-Eommerce" />
+              <SidebarButton to="/smarthouseproject" icon="bi-building" label="SS Smart House" />
+              <SidebarButton to="/smartjobsproject" icon="bi-briefcase" label="SS Smart Jobs" />
+              <SidebarButton to="/smartcaregiverproject" icon="bi-hospital" label="Smart Caregiver" />
             </>
           )}
 
-        {role === "Intern Developer" && activeMenu === "Fullstack" && (
-          <>
-          <SidebarButton to="/language" icon="bi-ui-checks-grid" label="Languages" />
-          <SidebarButton to="/country" icon="bi-ui-checks-grid" label="Country" />
-          <SidebarButton to="/state" icon="bi-caret-down-square" label="State" />
-          <SidebarButton to="/district" icon="bi-diagram-3" label="District" />
-          <SidebarButton to="/imageupload" icon="bi-file-image" label="Image Upload" />
-          <SidebarButton to="/radiobutton" icon="bi-record-circle" label="Radio Button" />
-          <SidebarButton to="/searching" icon="bi-search" label="Searching" />
-          <SidebarButton to="/pagination" icon="bi-list-nested" label="Pagination" />
-          <SidebarButton to="/exportcsv" icon="bi-list-nested" label="Export CSV" />          
-          <SidebarButton to="/checkbox" icon="bi-check-square" label="Checkbox" />
-          <SidebarButton to="/multiselectdropdown" icon="bi-check2-square" label="Multi Select Dropdown" />
-          <SidebarButton to="/authentication" icon="bi-shield-lock" label="Authentication" />
+          {/*{role === "Intern Developer" && activeMenu === "Fullstack" && ( */}
+          {activeMenu === "Fullstack" && (
+            <>
+              <SidebarButton to="/languagestatic" icon="bi-ui-checks-grid" label="Language" />
+              <SidebarButton to="/countrystatic" icon="bi-ui-checks-grid" label="Country" />
+              <SidebarButton to="/statestatic" icon="bi-caret-down-square" label="State" />
+              <SidebarButton to="/districtstatic" icon="bi-diagram-3" label="District" />
+              <SidebarButton to="/imageuploadstatic" icon="bi-file-image" label="Image Upload" />
+              <SidebarButton to="/radiobuttonstatic" icon="bi-record-circle" label="Radio Button" />
+              <SidebarButton to="/searchingstatic" icon="bi-search" label="Searching" />
+              <SidebarButton to="/paginationstatic" icon="bi-list-nested" label="Pagination" />
+              <SidebarButton to="/exportcsvstatic" icon="bi-list-nested" label="Export CSV" />
+              <SidebarButton to="/checkboxstatic" icon="bi-check-square" label="Checkbox" />
+              <SidebarButton to="/multiselectdropdownstatic" icon="bi-check2-square" label="Multi Select Dropdown" />
+              <SidebarButton to="/authenticationstatic" icon="bi-shield-lock" label="Authentication" />
+            </>
+          )}
+
+          {role === "Intern Developer" && activeMenu === "Fullstack" && (
+            <>
+              <SidebarButton to="/language" icon="bi-ui-checks-grid" label="Languages" />
+              <SidebarButton to="/country" icon="bi-ui-checks-grid" label="Country" />
+              <SidebarButton to="/state" icon="bi-caret-down-square" label="State" />
+              <SidebarButton to="/district" icon="bi-diagram-3" label="District" />
+              <SidebarButton to="/imageupload" icon="bi-file-image" label="Image Upload" />
+              <SidebarButton to="/radiobutton" icon="bi-record-circle" label="Radio Button" />
+              <SidebarButton to="/searching" icon="bi-search" label="Searching" />
+              <SidebarButton to="/pagination" icon="bi-list-nested" label="Pagination" />
+              <SidebarButton to="/exportcsv" icon="bi-list-nested" label="Export CSV" />
+              <SidebarButton to="/checkbox" icon="bi-check-square" label="Checkbox" />
+              <SidebarButton to="/multiselectdropdown" icon="bi-check2-square" label="Multi Select Dropdown" />
+              <SidebarButton to="/authentication" icon="bi-shield-lock" label="Authentication" />
             </>
           )}
 
           {activeMenu === "Dotnet" && (
             <>
-            <SidebarButton to="/netprojectsetup" icon="bi-calendar-check" label=".Net Project Setup" />
-            <SidebarButton to="/netlanguages" icon="bi-ui-checks-grid" label=".Net Language" />
-            <SidebarButton to="/netcountry" icon="bi-ui-checks-grid" label=".Net Country" />
-            <SidebarButton to="/netstate" icon="bi-caret-down-square" label=".Net State" />
-            <SidebarButton to="/netdistrict" icon="bi-diagram-3" label=".Net District" />
-            <SidebarButton to="/netimageupload" icon="bi-file-image" label=".Net Image Upload" />
-            <SidebarButton to="/netradiobutton" icon="bi-record-circle" label=".Net Radio Button" />
-            <SidebarButton to="/netsearching" icon="bi-search" label=".Net Searching" />
-            <SidebarButton to="/netpagination" icon="bi-list-nested" label=".Net Pagination" />
-            <SidebarButton to="/netexportcsv" icon="bi-list-nested" label=".Net Export CSV" />
-            <SidebarButton to="/netcheckbox" icon="bi-check-square" label=".Net Checkbox" />
-            <SidebarButton to="/netmultiselectdropdown" icon="bi-check2-square" label=".Net Multi Select Dropdown" />
-            <SidebarButton to="/netjwtauth" icon="bi-shield-lock" label=".Net JWT Auth" />
-            <SidebarButton to="/netgoogleauth" icon="bi-google" label=".Net Google Auth" />
-            <SidebarButton to="/netfacebookauth" icon="bi-facebook" label=".Net Facebook Auth" />
-            <SidebarButton to="/netonionarchitecture" icon="bi-layers" label=".Net Onion Architecture" />
-            <SidebarButton to="/netlogger" icon="bi-terminal" label=".Net Logger" />
-            <SidebarButton to="/netmicroservices" icon="bi-boxes" label=".Net Microservices" />
-            <SidebarButton to="/netcqrsdesignpattern" icon="bi-diagram-3-fill" label=".Net CQRS Design Pattern" />
-            <SidebarButton to="/netrepositorydesignpattern" icon="bi-diagram-3-fill" label="Repository Design Pattern" />
-            <SidebarButton to="/netquestions" icon="bi-calendar-check" label=".Net Questions" />
+              <SidebarButton to="/netprojectsetup" icon="bi-calendar-check" label=".Net Project Setup" />
+              <SidebarButton to="/netlanguages" icon="bi-ui-checks-grid" label=".Net Language" />
+              <SidebarButton to="/netcountry" icon="bi-ui-checks-grid" label=".Net Country" />
+              <SidebarButton to="/netstate" icon="bi-caret-down-square" label=".Net State" />
+              <SidebarButton to="/netdistrict" icon="bi-diagram-3" label=".Net District" />
+              <SidebarButton to="/netimageupload" icon="bi-file-image" label=".Net Image Upload" />
+              <SidebarButton to="/netradiobutton" icon="bi-record-circle" label=".Net Radio Button" />
+              <SidebarButton to="/netsearching" icon="bi-search" label=".Net Searching" />
+              <SidebarButton to="/netpagination" icon="bi-list-nested" label=".Net Pagination" />
+              <SidebarButton to="/netexportcsv" icon="bi-list-nested" label=".Net Export CSV" />
+              <SidebarButton to="/netcheckbox" icon="bi-check-square" label=".Net Checkbox" />
+              <SidebarButton to="/netmultiselectdropdown" icon="bi-check2-square" label=".Net Multi Select Dropdown" />
+              <SidebarButton to="/netjwtauth" icon="bi-shield-lock" label=".Net JWT Auth" />
+              <SidebarButton to="/netgoogleauth" icon="bi-google" label=".Net Google Auth" />
+              <SidebarButton to="/netfacebookauth" icon="bi-facebook" label=".Net Facebook Auth" />
+              <SidebarButton to="/netonionarchitecture" icon="bi-layers" label=".Net Onion Architecture" />
+              <SidebarButton to="/netlogger" icon="bi-terminal" label=".Net Logger" />
+              <SidebarButton to="/netmicroservices" icon="bi-boxes" label=".Net Microservices" />
+              <SidebarButton to="/netcqrsdesignpattern" icon="bi-diagram-3-fill" label=".Net CQRS Design Pattern" />
+              <SidebarButton to="/netrepositorydesignpattern" icon="bi-diagram-3-fill" label="Repository Design Pattern" />
+              <SidebarButton to="/netquestions" icon="bi-calendar-check" label=".Net Questions" />
             </>
           )}
 
           {activeMenu === "Springboot" && (
             <>
-            <SidebarButton to="/javaprojectsetup" icon="bi-calendar-check" label="Java Project Setup" />
-            <SidebarButton to="/javalanguages" icon="bi-ui-checks-grid" label="Java Language" />
-            <SidebarButton to="/javacountry" icon="bi-ui-checks-grid" label="Java Country" />
-            <SidebarButton to="/javastate" icon="bi-caret-down-square" label="Java State" />
-            <SidebarButton to="/javadistrict" icon="bi-diagram-3" label="Java District" />
-            <SidebarButton to="/javaimageupload" icon="bi-file-image" label="Java Image Upload" />
-            <SidebarButton to="/javaradiobutton" icon="bi-record-circle" label="Java Radio Button" />
-            <SidebarButton to="/javasearching" icon="bi-search" label="Java Searching" />
-            <SidebarButton to="/javapagination" icon="bi-list-nested" label="Java Pagination" />
-            <SidebarButton to="/javaexportcsv" icon="bi-list-nested" label="Java Export CSV" />
-            <SidebarButton to="/javacheckbox" icon="bi-check-square" label="Java Checkbox" />
-            <SidebarButton to="/javamultiselectdropdown" icon="bi-check2-square" label="Java Multi Select Dropdown" />
-            <SidebarButton to="/javajwtauth" icon="bi-shield-lock" label="Java JWT Auth" />
-            <SidebarButton to="/javagoogleauth" icon="bi-google" label="Java Google Auth" />
-            <SidebarButton to="/javafacebookauth" icon="bi-facebook" label="Java Facebook Auth" />
-            <SidebarButton to="/javaonionarchitecture" icon="bi-layers" label="Java Onion Architecture" />
-            <SidebarButton to="/javalogger" icon="bi-terminal" label="Java Logger" />
-            <SidebarButton to="/javamicroservices" icon="bi-boxes" label="Java Microservices" />
-            <SidebarButton to="/javacqrsdesignpattern" icon="bi-diagram-3-fill" label="Java CQRS Design Pattern" />
-            <SidebarButton to="/javaquestions" icon="bi-calendar-check" label="Java Questions" />
+              <SidebarButton to="/javaprojectsetup" icon="bi-calendar-check" label="Java Project Setup" />
+              <SidebarButton to="/javalanguages" icon="bi-ui-checks-grid" label="Java Language" />
+              <SidebarButton to="/javacountry" icon="bi-ui-checks-grid" label="Java Country" />
+              <SidebarButton to="/javastate" icon="bi-caret-down-square" label="Java State" />
+              <SidebarButton to="/javadistrict" icon="bi-diagram-3" label="Java District" />
+              <SidebarButton to="/javaimageupload" icon="bi-file-image" label="Java Image Upload" />
+              <SidebarButton to="/javaradiobutton" icon="bi-record-circle" label="Java Radio Button" />
+              <SidebarButton to="/javasearching" icon="bi-search" label="Java Searching" />
+              <SidebarButton to="/javapagination" icon="bi-list-nested" label="Java Pagination" />
+              <SidebarButton to="/javaexportcsv" icon="bi-list-nested" label="Java Export CSV" />
+              <SidebarButton to="/javacheckbox" icon="bi-check-square" label="Java Checkbox" />
+              <SidebarButton to="/javamultiselectdropdown" icon="bi-check2-square" label="Java Multi Select Dropdown" />
+              <SidebarButton to="/javajwtauth" icon="bi-shield-lock" label="Java JWT Auth" />
+              <SidebarButton to="/javagoogleauth" icon="bi-google" label="Java Google Auth" />
+              <SidebarButton to="/javafacebookauth" icon="bi-facebook" label="Java Facebook Auth" />
+              <SidebarButton to="/javaonionarchitecture" icon="bi-layers" label="Java Onion Architecture" />
+              <SidebarButton to="/javalogger" icon="bi-terminal" label="Java Logger" />
+              <SidebarButton to="/javamicroservices" icon="bi-boxes" label="Java Microservices" />
+              <SidebarButton to="/javacqrsdesignpattern" icon="bi-diagram-3-fill" label="Java CQRS Design Pattern" />
+              <SidebarButton to="/javaquestions" icon="bi-calendar-check" label="Java Questions" />
             </>
           )}
 
           {activeMenu === "Node" && (
             <>
-            <SidebarButton to="/nodeprojectsetup" icon="bi-calendar-check" label="Node Project Setup" />
-            <SidebarButton to="/nodelanguages" icon="bi-ui-checks-grid" label="Node Language" />
-            <SidebarButton to="/nodecountry" icon="bi-ui-checks-grid" label="Node Country" />
-            <SidebarButton to="/nodestate" icon="bi-caret-down-square" label="Node State" />
-            <SidebarButton to="/nodedistrict" icon="bi-diagram-3" label="Node District" />
-            <SidebarButton to="/nodeimageupload" icon="bi-file-image" label="Node Image Upload" />
-            <SidebarButton to="/noderadiobutton" icon="bi-record-circle" label="Node Radio Button" />
-            <SidebarButton to="/nodesearching" icon="bi-search" label="Node Searching" />
-            <SidebarButton to="/nodepagination" icon="bi-list-nested" label="Node Pagination" />
-            <SidebarButton to="/nodeexportcsv" icon="bi-list-nested" label="Node Export CSV" />
-            <SidebarButton to="/nodecheckbox" icon="bi-check-square" label="Node Checkbox" />
-            <SidebarButton to="/nodemultiselectdropdown" icon="bi-check2-square" label="Node Multi Select Dropdown" />
-            <SidebarButton to="/nodejwtauth" icon="bi-shield-lock" label="Node JWT Auth" />
-            <SidebarButton to="/nodegoogleauth" icon="bi-google" label="Node Google Auth" />
-            <SidebarButton to="/nodefacebookauth" icon="bi-facebook" label="Node Facebook Auth" />
-            <SidebarButton to="/nodelogger" icon="bi-terminal" label="Node Logger" />
-            <SidebarButton to="/nodemicroservices" icon="bi-boxes" label="Node Microservices" />
-            <SidebarButton to="/nodequestions" icon="bi-calendar-check" label="Node Questions" />
+              <SidebarButton to="/nodeprojectsetup" icon="bi-calendar-check" label="Node Project Setup" />
+              <SidebarButton to="/nodelanguages" icon="bi-ui-checks-grid" label="Node Language" />
+              <SidebarButton to="/nodecountry" icon="bi-ui-checks-grid" label="Node Country" />
+              <SidebarButton to="/nodestate" icon="bi-caret-down-square" label="Node State" />
+              <SidebarButton to="/nodedistrict" icon="bi-diagram-3" label="Node District" />
+              <SidebarButton to="/nodeimageupload" icon="bi-file-image" label="Node Image Upload" />
+              <SidebarButton to="/noderadiobutton" icon="bi-record-circle" label="Node Radio Button" />
+              <SidebarButton to="/nodesearching" icon="bi-search" label="Node Searching" />
+              <SidebarButton to="/nodepagination" icon="bi-list-nested" label="Node Pagination" />
+              <SidebarButton to="/nodeexportcsv" icon="bi-list-nested" label="Node Export CSV" />
+              <SidebarButton to="/nodecheckbox" icon="bi-check-square" label="Node Checkbox" />
+              <SidebarButton to="/nodemultiselectdropdown" icon="bi-check2-square" label="Node Multi Select Dropdown" />
+              <SidebarButton to="/nodejwtauth" icon="bi-shield-lock" label="Node JWT Auth" />
+              <SidebarButton to="/nodegoogleauth" icon="bi-google" label="Node Google Auth" />
+              <SidebarButton to="/nodefacebookauth" icon="bi-facebook" label="Node Facebook Auth" />
+              <SidebarButton to="/nodelogger" icon="bi-terminal" label="Node Logger" />
+              <SidebarButton to="/nodemicroservices" icon="bi-boxes" label="Node Microservices" />
+              <SidebarButton to="/nodequestions" icon="bi-calendar-check" label="Node Questions" />
             </>
           )}
 
@@ -217,63 +217,63 @@ function Sidebar({ activeMenu }) {
 
           {activeMenu === "DevOps" && (
             <>
-            <SidebarButton to="/amplify" icon="bi-gear-fill" label="Amplify" />
-            <SidebarButton to="/jenkins" icon="bi-gear-fill" label="Jenkins Setup" />
-            <SidebarButton to="/cicdpipelinesreact" icon="bi-box-arrow-in-up-right" label="CI-CD Pipelines - React" />
-            <SidebarButton to="/cicdpipelinesnext" icon="bi-box-arrow-in-up-right" label="CI-CD Pipelines - Next" />
-            <SidebarButton to="/cicdpipelinesnode" icon="bi-box-arrow-in-up-right" label="CI-CD Pipelines - Node" />
-            <SidebarButton to="/cicdpipelinesnetcore" icon="bi-box-arrow-in-up-right" label="CI-CD Pipelines - .Net Core" />
-            <SidebarButton to="/docker" icon="bi-box-seam" label="Docker" />
-            <SidebarButton to="/kubernetes" icon="bi-diagram-3-fill" label="Kubernetes" />
-            <SidebarButton to="/ansible" icon="bi-tools" label="Ansible" />
-            <SidebarButton to="/terraform" icon="bi-layers" label="Terraform" />
-            <SidebarButton to="/monitoring" icon="bi-graph-up-arrow" label="Monitoring & Logging" />
-            <SidebarButton to="/github" icon="bi-git" label="Git & GitHub" />
-            <SidebarButton to="/devopsquestions" icon="bi-question-circle" label="DevOps Questions" />
+              <SidebarButton to="/amplify" icon="bi-gear-fill" label="Amplify" />
+              <SidebarButton to="/jenkins" icon="bi-gear-fill" label="Jenkins Setup" />
+              <SidebarButton to="/cicdpipelinesreact" icon="bi-box-arrow-in-up-right" label="CI-CD Pipelines - React" />
+              <SidebarButton to="/cicdpipelinesnext" icon="bi-box-arrow-in-up-right" label="CI-CD Pipelines - Next" />
+              <SidebarButton to="/cicdpipelinesnode" icon="bi-box-arrow-in-up-right" label="CI-CD Pipelines - Node" />
+              <SidebarButton to="/cicdpipelinesnetcore" icon="bi-box-arrow-in-up-right" label="CI-CD Pipelines - .Net Core" />
+              <SidebarButton to="/docker" icon="bi-box-seam" label="Docker" />
+              <SidebarButton to="/kubernetes" icon="bi-diagram-3-fill" label="Kubernetes" />
+              <SidebarButton to="/ansible" icon="bi-tools" label="Ansible" />
+              <SidebarButton to="/terraform" icon="bi-layers" label="Terraform" />
+              <SidebarButton to="/monitoring" icon="bi-graph-up-arrow" label="Monitoring & Logging" />
+              <SidebarButton to="/github" icon="bi-git" label="Git & GitHub" />
+              <SidebarButton to="/devopsquestions" icon="bi-question-circle" label="DevOps Questions" />
             </>
           )}
 
           {activeMenu === "React" && (
             <>
-            <SidebarButton to="/reactprojectsetup" icon="bi-calendar-check" label="React Project Setup" />
-            <SidebarButton to="/reactlanguages" icon="bi-ui-checks-grid" label="React Language" />
-            <SidebarButton to="/reactcountry" icon="bi-ui-checks-grid" label="React Country" />
-            <SidebarButton to="/reactstate" icon="bi-caret-down-square" label="React State" />
-            <SidebarButton to="/reactdistrict" icon="bi-diagram-3" label="React District" />
-            <SidebarButton to="/reactimageupload" icon="bi-file-image" label="React Image Upload" />
-            <SidebarButton to="/reactradiobutton" icon="bi-record-circle" label="React Radio Button" />
-            <SidebarButton to="/reactcheckbox" icon="bi-check-square" label="React Checkbox" />
-            <SidebarButton to="/reactmultiselectdropdown" icon="bi-check2-square" label="React Multi Select Dropdown" />
-            <SidebarButton to="/reactsearching" icon="bi-search" label="React Searching" />
-            <SidebarButton to="/reactpagination" icon="bi-list-nested" label="React Pagination" />
-            <SidebarButton to="/reactjwtauth" icon="bi-shield-lock" label="React JWT Auth" />
-            <SidebarButton to="/reactlocalstorage" icon="bi-layers" label="React Local Storage" />
-            <SidebarButton to="/reactzustand" icon="bi-diagram-3-fill" label="React Zustand" />
-            <SidebarButton to="/reactredux" icon="bi-terminal" label="React Redux" />
-            <SidebarButton to="/reactreducer" icon="bi-boxes" label="React Reducer" />
-            <SidebarButton to="/reactquestions" icon="bi-calendar-check" label="React Questions" />
+              <SidebarButton to="/reactprojectsetup" icon="bi-calendar-check" label="React Project Setup" />
+              <SidebarButton to="/reactlanguages" icon="bi-ui-checks-grid" label="React Language" />
+              <SidebarButton to="/reactcountry" icon="bi-ui-checks-grid" label="React Country" />
+              <SidebarButton to="/reactstate" icon="bi-caret-down-square" label="React State" />
+              <SidebarButton to="/reactdistrict" icon="bi-diagram-3" label="React District" />
+              <SidebarButton to="/reactimageupload" icon="bi-file-image" label="React Image Upload" />
+              <SidebarButton to="/reactradiobutton" icon="bi-record-circle" label="React Radio Button" />
+              <SidebarButton to="/reactcheckbox" icon="bi-check-square" label="React Checkbox" />
+              <SidebarButton to="/reactmultiselectdropdown" icon="bi-check2-square" label="React Multi Select Dropdown" />
+              <SidebarButton to="/reactsearching" icon="bi-search" label="React Searching" />
+              <SidebarButton to="/reactpagination" icon="bi-list-nested" label="React Pagination" />
+              <SidebarButton to="/reactjwtauth" icon="bi-shield-lock" label="React JWT Auth" />
+              <SidebarButton to="/reactlocalstorage" icon="bi-layers" label="React Local Storage" />
+              <SidebarButton to="/reactzustand" icon="bi-diagram-3-fill" label="React Zustand" />
+              <SidebarButton to="/reactredux" icon="bi-terminal" label="React Redux" />
+              <SidebarButton to="/reactreducer" icon="bi-boxes" label="React Reducer" />
+              <SidebarButton to="/reactquestions" icon="bi-calendar-check" label="React Questions" />
             </>
           )}
 
           {activeMenu === "Next" && (
             <>
-            <SidebarButton to="/nextprojectsetup" icon="bi-calendar-check" label="Next Project Setup" />
-            <SidebarButton to="/nextlanguages" icon="bi-ui-checks-grid" label="Next Language" />
-            <SidebarButton to="/nextcountry" icon="bi-ui-checks-grid" label="Next Country" />
-            <SidebarButton to="/nextstate" icon="bi-caret-down-square" label="Next State" />
-            <SidebarButton to="/nextdistrict" icon="bi-diagram-3" label="Next District" />
-            <SidebarButton to="/nextradiobutton" icon="bi-record-circle" label="Next Radio Button" />
-            <SidebarButton to="/nextcheckbox" icon="bi-check-square" label="Next Checkbox" />
-            <SidebarButton to="/nextmultiselectdropdown" icon="bi-check2-square" label="Next Multi Select Dropdown" />
-            <SidebarButton to="/nextimageupload" icon="bi-file-image" label="Next Image Upload" />
-            <SidebarButton to="/nextsearching" icon="bi-search" label="Next Searching" />
-            <SidebarButton to="/nextpagination" icon="bi-list-nested" label="Next Pagination" />
-            <SidebarButton to="/nextjwtauth" icon="bi-shield-lock" label="Next JWT Auth" />
-            <SidebarButton to="/nextlocalstorage" icon="bi-layers" label="Next Local Storage" />
-            <SidebarButton to="/nextzustand" icon="bi-diagram-3-fill" label="Next Zustand" />
-            <SidebarButton to="/nextredux" icon="bi-terminal" label="Next Redux" />
-            <SidebarButton to="/nextreducer" icon="bi-boxes" label="Next Reducer" />
-            <SidebarButton to="/nextquestions" icon="bi-calendar-check" label="Next Questions" />
+              <SidebarButton to="/nextprojectsetup" icon="bi-calendar-check" label="Next Project Setup" />
+              <SidebarButton to="/nextlanguages" icon="bi-ui-checks-grid" label="Next Language" />
+              <SidebarButton to="/nextcountry" icon="bi-ui-checks-grid" label="Next Country" />
+              <SidebarButton to="/nextstate" icon="bi-caret-down-square" label="Next State" />
+              <SidebarButton to="/nextdistrict" icon="bi-diagram-3" label="Next District" />
+              <SidebarButton to="/nextradiobutton" icon="bi-record-circle" label="Next Radio Button" />
+              <SidebarButton to="/nextcheckbox" icon="bi-check-square" label="Next Checkbox" />
+              <SidebarButton to="/nextmultiselectdropdown" icon="bi-check2-square" label="Next Multi Select Dropdown" />
+              <SidebarButton to="/nextimageupload" icon="bi-file-image" label="Next Image Upload" />
+              <SidebarButton to="/nextsearching" icon="bi-search" label="Next Searching" />
+              <SidebarButton to="/nextpagination" icon="bi-list-nested" label="Next Pagination" />
+              <SidebarButton to="/nextjwtauth" icon="bi-shield-lock" label="Next JWT Auth" />
+              <SidebarButton to="/nextlocalstorage" icon="bi-layers" label="Next Local Storage" />
+              <SidebarButton to="/nextzustand" icon="bi-diagram-3-fill" label="Next Zustand" />
+              <SidebarButton to="/nextredux" icon="bi-terminal" label="Next Redux" />
+              <SidebarButton to="/nextreducer" icon="bi-boxes" label="Next Reducer" />
+              <SidebarButton to="/nextquestions" icon="bi-calendar-check" label="Next Questions" />
             </>
           )}
 
@@ -295,6 +295,8 @@ function Sidebar({ activeMenu }) {
             <SidebarButton to="/angularquestions" icon="bi-calendar-check" label="Angular Questions" />
             </>
           )} */}
+
+
 
           {role === "Super Admin" && (
             <>
@@ -409,22 +411,22 @@ function Sidebar({ activeMenu }) {
                 </Link>
               </li>
               <li className="nav-item">
-                <Link to="/jobseekerreport" className={`nav-link d-flex align-items-center ${location.pathname === "/jobseekerreport" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> Job Seeker Report
+                <Link to="/jobeekerreport" className={`nav-link d-flex align-items-center ${location.pathname === "/jobeekerreport" ? "active" : "text-light"}`}>
+                  <i className="bi bi-clipboard-check me-2"></i> Job Seeker Report
                 </Link>
               </li>
               <li className="nav-item">
                 <Link to="/companyreport" className={`nav-link d-flex align-items-center ${location.pathname === "/companyreport" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> Company Report
+                  <i className="bi bi-bar-chart-line me-2"></i> Company Report
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/feedbackreport" className={`nav-link d-flex align-items-center ${location.pathname === "/feedbackreport" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> Feedback Report
+                  <i className="bi bi-chat-dots-fill me-2"></i> Feedback Report
                 </Link>
               </li>
             </>
-          )}          
+          )}
 
           {role === "Smart Jobs Company" && (
             <>
@@ -472,7 +474,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/appliedjobs" className={`nav-link d-flex align-items-center ${location.pathname === "/appliedjobs" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Applied Job
                 </Link>
-              </li>              
+              </li>
             </>
           )}
 
@@ -492,7 +494,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/employee" className={`nav-link d-flex align-items-center ${location.pathname === "/employee" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Employee
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/employeereport" className={`nav-link d-flex align-items-center ${location.pathname === "/employeereport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Employee Report
@@ -537,7 +539,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/leavereport" className={`nav-link d-flex align-items-center ${location.pathname === "/leavereport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Leave Report
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/salaryreport" className={`nav-link d-flex align-items-center ${location.pathname === "/salaryreport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Salary Report
@@ -562,7 +564,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/division" className={`nav-link d-flex align-items-center ${location.pathname === "/division" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Division
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/staff" className={`nav-link d-flex align-items-center ${location.pathname === "/staff" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Staff
@@ -612,7 +614,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/studentreport" className={`nav-link d-flex align-items-center ${location.pathname === "/studentreport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Student Report
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/attendance" className={`nav-link d-flex align-items-center ${location.pathname === "/attendancereport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Attendance
@@ -662,7 +664,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/complain" className={`nav-link d-flex align-items-center ${location.pathname === "/complain" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Complain
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/attendancereport" className={`nav-link d-flex align-items-center ${location.pathname === "/attendancereport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Attendance Report
@@ -687,7 +689,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/item" className={`nav-link d-flex align-items-center ${location.pathname === "/item" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Add Item
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/quantity" className={`nav-link d-flex align-items-center ${location.pathname === "/quantity" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Add Quantity
@@ -702,7 +704,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/viewpayment" className={`nav-link d-flex align-items-center ${location.pathname === "/viewpayment" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> View Payment
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/reports" className={`nav-link d-flex align-items-center ${location.pathname === "/reports" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Reports
@@ -732,7 +734,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/mypayment" className={`nav-link d-flex align-items-center ${location.pathname === "/mypayment" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> My Payment
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/mycart" className={`nav-link d-flex align-items-center ${location.pathname === "/mycart" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> My Cart
@@ -757,7 +759,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/book" className={`nav-link d-flex align-items-center ${location.pathname === "/book" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Add Book
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/bookreport" className={`nav-link d-flex align-items-center ${location.pathname === "/bookreport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Book Report
@@ -772,7 +774,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/student" className={`nav-link d-flex align-items-center ${location.pathname === "/student" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Add Student
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/studentreports" className={`nav-link d-flex align-items-center ${location.pathname === "/studentreports" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Student Report
@@ -787,7 +789,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/issuereport" className={`nav-link d-flex align-items-center ${location.pathname === "/issuereport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Issue Report
                 </Link>
-              </li>              
+              </li>
               <li className="nav-item">
                 <Link to="/returnbook" className={`nav-link d-flex align-items-center ${location.pathname === "/returnbook" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Return Book
@@ -817,7 +819,7 @@ function Sidebar({ activeMenu }) {
                 <Link to="/penaltyreport" className={`nav-link d-flex align-items-center ${location.pathname === "/penaltyreport" ? "active" : "text-light"}`}>
                   <i className="bi bi-house-door-fill me-2"></i> Penalty Report
                 </Link>
-              </li>              
+              </li>
             </>
           )}
 
@@ -850,10 +852,10 @@ function Sidebar({ activeMenu }) {
               </li>
             </>
           )}
-
         </ul>
       </div>
-    </div>
+    </div >
+
   );
 }
 export default Sidebar;

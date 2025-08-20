@@ -199,6 +199,9 @@ import Angularpagination from "./Angular/Angularpagination";
 import Angularjwtauth from "./Angular/Angularjwtauth";
 import Angularlocalstorage from "./Angular/Angularlocalstorage";
 import Angularquestions from "./Angular/Angularquestions";
+import JobSeekerReport from "./Projects/SmartJobs/JobSeekerReport";
+import CompanyReport from "./Projects/SmartJobs/CompanyReport";
+import FeedbackReport from "./Projects/SmartJobs/FeedbackReport";
 
 function App() {
   const [activeMenu, setActiveMenu] = useState("Fullstack");
@@ -435,6 +438,13 @@ function App() {
             <Route path="/angularjwtauth" element={<Angularjwtauth />} />
             <Route path="/angularlocalstorage" element={<Angularlocalstorage />} />
             <Route path="/angularquestions" element={<Angularquestions />} />
+
+            {/* SmartJobs */}
+            <Route path="/jobeekerreport" element={<JobSeekerReport />} />
+            <Route path="/companyreport" element={<CompanyReport />} />
+            <Route path="/feedbackreport" element={<FeedbackReport />} />
+
+
           </Routes>
         </div>
       </div>
