@@ -10,19 +10,29 @@ function JobSeekerReport() {
     const baseURL = process.env.REACT_APP_BASE_URL;
 
     useEffect(() => {
-        fetchProfiles();
-    }, []);
+        const fetchProfiles = async () => {
+            try {
+                const response = await axios.get(`${baseURL}/JobSeekers`);
+                const result = response.data;
 
-    const fetchProfiles = async () => {
-        try {
-            const response = await axios.get(`${baseURL}/api/JobSeekerProfiles`);
-            if (response.data?.data) {
-                setProfiles(response.data.data);
+                if (Array.isArray(result)) {
+                    // ✅ Jab API directly array return kare
+                    setProfiles(result);
+                } else if (result && Array.isArray(result.data)) {
+                    // ✅ Jab API { data: [...] } return kare
+                    setProfiles(result.data);
+                } else {
+                    setProfiles([]);
+                    console.warn("⚠️ API returned invalid or empty data format:", result);
+                }
+            } catch (err) {
+                console.error("❌ Error fetching job seeker profiles", err);
             }
-        } catch (err) {
-            console.error("Error fetching job seeker profiles", err);
-        }
-    };
+        };
+
+        fetchProfiles();
+    }, [baseURL]);
+
 
     const filteredProfiles = profiles.filter(profile =>
         `${profile.email} ${profile.mobile}`
@@ -113,6 +123,7 @@ function JobSeekerReport() {
                     <thead className="table-light">
                         <tr>
                             <th>ID</th>
+                            <th>User ID</th>
                             <th>Email</th>
                             <th>Mobile</th>
                             <th>Gender</th>
@@ -135,6 +146,7 @@ function JobSeekerReport() {
                             paginatedProfiles.map(p => (
                                 <tr key={p.id}>
                                     <td>{p.id}</td>
+                                    <td>{p.userId}</td>
                                     <td>{p.email}</td>
                                     <td>{p.mobile}</td>
                                     <td>{p.gender}</td>

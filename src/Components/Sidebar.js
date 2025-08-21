@@ -436,23 +436,23 @@ function Sidebar({ activeMenu }) {
                 </Link>
               </li>
               <li className="nav-item">
-                <Link to="/postnewjobs" className={`nav-link d-flex align-items-center ${location.pathname === "/postnewjobs" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> Post New Jobs
+                <Link to="/companyprofile" className={`nav-link d-flex align-items-center ${location.pathname === "/companyprofile" ? "active" : "text-light"}`}>
+                  <i className="bi bi-building me-2"></i> Company Profile
                 </Link>
               </li>
               <li className="nav-item">
-                <Link to="/mypostedjobs" className={`nav-link d-flex align-items-center ${location.pathname === "/mypostedjobs" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> My Posted Jobs
+                <Link to="/postnewjob" className={`nav-link d-flex align-items-center ${location.pathname === "/postnewjob" ? "active" : "text-light"}`}>
+                  <i className="bi bi-plus-circle me-2"></i> Post New Jobs
                 </Link>
               </li>
               <li className="nav-item">
                 <Link to="/profilematch" className={`nav-link d-flex align-items-center ${location.pathname === "/profilematch" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> Profile Match
+                  <i className="bi bi-person-check-fill me-2"></i> Profile Match
                 </Link>
               </li>
               <li className="nav-item">
                 <Link to="/appliedjobs" className={`nav-link d-flex align-items-center ${location.pathname === "/appliedjobs" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> Applied Jobs
+                  <i className="bi bi-check2-square me-2"></i> Applied Jobs
                 </Link>
               </li>
             </>
@@ -466,13 +466,23 @@ function Sidebar({ activeMenu }) {
                 </Link>
               </li>
               <li className="nav-item">
+                <Link to="/employeeprofile" className={`nav-link d-flex align-items-center ${location.pathname === "/employeeprofile" ? "active" : "text-light"}`}>
+                  <i className="bi bi-emoji-smile me-2"></i> Employee Profile
+                </Link>
+              </li>
+              <li className="nav-item">
                 <Link to="/jobmatch" className={`nav-link d-flex align-items-center ${location.pathname === "/jobmatch" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> Job Matche
+                  <i className="bi bi-briefcase me-2"></i> Job Match
                 </Link>
               </li>
               <li className="nav-item">
                 <Link to="/appliedjobs" className={`nav-link d-flex align-items-center ${location.pathname === "/appliedjobs" ? "active" : "text-light"}`}>
-                  <i className="bi bi-house-door-fill me-2"></i> Applied Job
+                  <i className="bi bi-file-earmark-check me-2"></i> Applied Job
+                </Link>
+              </li>
+              <li className="nav-item">
+                <Link to="/myinbox" className={`nav-link d-flex align-items-center ${location.pathname === "/myinbox" ? "active" : "text-light"}`}>
+                  <i className="bi bi-envelope-fill me-2"></i> My Inbox
                 </Link>
               </li>
             </>

@@ -202,6 +202,12 @@ import Angularquestions from "./Angular/Angularquestions";
 import JobSeekerReport from "./Projects/SmartJobs/JobSeekerReport";
 import CompanyReport from "./Projects/SmartJobs/CompanyReport";
 import FeedbackReport from "./Projects/SmartJobs/FeedbackReport";
+import PostNewJob from "./Projects/SmartJobs/PostNewJob";
+import CompanyProfile from "./Projects/SmartJobs/CompanyProfile";
+import EmployeeProfile from "./Projects/SmartJobs/EmployeeProfile";
+import JobMatch from "./Projects/SmartJobs/JobMatch";
+import ProfileMatch from "./Projects/SmartJobs/ProfileMatch";
+import MyInbox from "./Projects/SmartJobs/MyInbox";
 
 function App() {
   const [activeMenu, setActiveMenu] = useState("Fullstack");
@@ -443,6 +449,13 @@ function App() {
             <Route path="/jobeekerreport" element={<JobSeekerReport />} />
             <Route path="/companyreport" element={<CompanyReport />} />
             <Route path="/feedbackreport" element={<FeedbackReport />} />
+            <Route path="/postnewjob" element={<PostNewJob />} />
+            <Route path="/companyprofile" element={<CompanyProfile />} />
+            <Route path="/employeeprofile" element={<EmployeeProfile />} />
+            <Route path="/jobmatch" element={<JobMatch />} />
+            <Route path="/profilematch" element={<ProfileMatch />} />
+            <Route path="/myinbox" element={<MyInbox />} />
+
 
 
           </Routes>

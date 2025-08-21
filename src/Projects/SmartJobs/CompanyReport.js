@@ -12,14 +12,18 @@ function CompanyReport() {
     useEffect(() => {
         const fetchCompanies = async () => {
             try {
-                const response = await axios.get(`${baseURL}/api/CompanyProfiles`);
+                const response = await axios.get(`${baseURL}/companyprofiles`);
                 const result = response.data;
 
-                if (result && Array.isArray(result.data)) {
+                if (Array.isArray(result)) {
+                    // ✅ जब API सीधे array return करे
+                    setCompanies(result);
+                } else if (result && Array.isArray(result.data)) {
+                    // ✅ जब API { data: [...] } return करे
                     setCompanies(result.data);
                 } else {
                     setCompanies([]);
-                    console.warn("API returned invalid or empty data format.");
+                    console.warn("API returned invalid or empty data format:", result);
                 }
             } catch (error) {
                 console.error("❌ Error fetching company data:", error);
@@ -28,6 +32,7 @@ function CompanyReport() {
 
         fetchCompanies();
     }, [baseURL]);
+
 
     const filteredCompanies = companies.filter(cmp =>
         cmp.email?.toLowerCase().includes(searchTerm.toLowerCase()) ||
